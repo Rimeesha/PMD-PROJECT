@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Image -->
+    <ImageView
+        android:id="@+id/imgBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_commuter1" />
+
+    <!-- Semi-transparent overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000" /> <!-- 50% black overlay -->
+
+    <!-- Scrollable form -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <!-- Card container -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#CCFFFFFF"> <!-- 80% white -->
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <!-- Page Title -->
+                <TextView
+                    android:id="@+id/tvCreateTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Create Ride Post"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#000000"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Input fields -->
+                <EditText
+                    android:id="@+id/etOrigin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Origin"
+                    android:backgroundTint="#CCCCCC"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:inputType="text" />
+
+                <EditText
+                    android:id="@+id/etDestination"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Destination"
+                    android:backgroundTint="#CCCCCC"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:inputType="text" />
+
+                <EditText
+                    android:id="@+id/etDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Date (optional)"
+                    android:backgroundTint="#CCCCCC"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:inputType="date" />
+
+                <EditText
+                    android:id="@+id/etTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Time (optional)"
+                    android:backgroundTint="#CCCCCC"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:inputType="time" />
+
+                <EditText
+                    android:id="@+id/etContact"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Contact (optional)"
+                    android:backgroundTint="#CCCCCC"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:inputType="phone" />
+
+                <EditText
+                    android:id="@+id/etNotes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Notes (optional)"
+                    android:backgroundTint="#CCCCCC"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"
+                    android:padding="12dp"
+                    android:layout_marginBottom="16dp"
+                    android:inputType="textMultiLine"
+                    android:lines="3" />
+
+                <!-- Create Post Button -->
+                <Button
+                    android:id="@+id/btnCreatePost"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Create Post"
+                    android:textAllCaps="false"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#3F51B5"
+                    android:padding="14dp" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+    </ScrollView>
+
+</RelativeLayout>
